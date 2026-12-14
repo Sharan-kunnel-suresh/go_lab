@@ -1,5 +1,5 @@
 // Sharan KunnelSuresh, 251ADB024
-// Resources used: ChatGPT, Go documentation, and Go by Example
+// Resources used: ChatGPT, https://chatgpt.com/share/6b1fcb36-0518-83ed-9c4f-3c3ae0ba87c8
 
 package main
 
